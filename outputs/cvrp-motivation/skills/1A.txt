@@ -1,0 +1,1 @@
+At each step choose the nearest capacity-feasible unserved customer. Continue serving until no customer fits.

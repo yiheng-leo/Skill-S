@@ -1,0 +1,3 @@
+At the depot, look at every pair of distinct unserved customers whose combined demand fits in the vehicle. For each pair (i,j), compute the distance saved by serving both on a single depot trip instead of separately: d(0,i) + d(0,j) - d(i,j). Pick the pair with the largest saving. Resolve equal pair savings by the lexicographically smallest sorted pair of IDs. Visit its smaller-ID endpoint first. If no pair fits, visit the farthest unserved customer (smaller ID on ties).
+
+Away from the depot, among feasible unserved customers j choose the one maximizing d(0,current) + d(0,j) - d(current,j). Break ties by smaller ID. Continue as long as a customer fits. This rule can serve three or more customers in a route when capacity permits.

@@ -1,0 +1,12 @@
+{
+  "population": 2,
+  "generations": 1,
+  "inner_budget": 2,
+  "seed": 2025,
+  "design_counts": [2, 2, 2],
+  "selection_counts": [2, 2, 2],
+  "test_counts": [4, 8, 8],
+  "sizes": [20, 50],
+  "worker_image": "python:3.11-slim",
+  "worker_timeout": 60
+}

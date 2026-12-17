@@ -1,0 +1,14 @@
+{
+  "groups": {
+    "initial": "simple-unchanged",
+    "joint": "simple-36-3-set",
+    "native": "simple-36-3-opt"
+  },
+  "panels": {
+    "91501": "4054932521630661ee7bcd8f162eebcd8d83553156296721f8045e49cf7c83aa",
+    "91502": "70b8adb19c7399756a8c093a1ad27e7e8a474e28a22e700d61119165e766e1cd",
+    "91503": "10bf4d38d40f363240f6e7b5563079b3089891e353c7ddb2fc57320b6fb3f825",
+    "old": "7856613cf404d950f8f5c3ce76896ff89ecd992e10bcfe91941eaea9002f2af9"
+  },
+  "note": "Post-hoc analysis to explain the change in scores. Keep the historical six trained runs and the current three as-is. Re-evaluate all frozen programs on each other\u2019s cases with the same scoring and failure cost. No regeneration or training. Report new and old models on identical panels, avoiding any assumption that the starter is the only cause. No tuning on old cases."
+}

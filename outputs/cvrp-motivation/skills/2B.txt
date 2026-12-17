@@ -1,0 +1,1 @@
+When dispatching a fresh vehicle, visit the farthest feasible unserved customer from the depot first. For the rest of this route, choose the nearest feasible customer to the current customer. Continue until no customer fits.

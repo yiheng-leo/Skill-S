@@ -1,0 +1,8 @@
+{
+  "file_sha": "2e25427f0e8d698c7210f00d862f75416bd8de65288cb817a05011c3d87ae9e8",
+  "scope": "Unfinished minimal and A-strict at 36 only. All old outer receipts count. Keep the original per-repeat train and readout token caps, combining methods within each repeat. The initial smoke client grouped all seeds together and labelled readout as train.",
+  "limits": {
+    "train": 30000000,
+    "readout": 10000000
+  }
+}

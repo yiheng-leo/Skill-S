@@ -1,0 +1,56 @@
+{
+  "model": "CS/DeepSeek-V4-Flash-FP8",
+  "starter": "Take a feasible action with low immediate cost. If two options are close, prefer the one that leaves more useful choices for the remaining work. Only use visible information. Check that the decision is valid at the beginning and end.",
+  "seeds": [
+    91501,
+    91502,
+    91503,
+    91601,
+    91602,
+    91603
+  ],
+  "panels": {
+    "abc-skill-s-confirm-20261215-v1": "c9d104322630b700b65f535c351877f2dfd1d27895f48667ce2cc6808d265560",
+    "abc-skill-s-progress-20261215-v1": "8e23d9ac42494bbf60f8be24d817d91a21d354df43342d5913b5b33e6c2eaf53"
+  },
+  "training": "cc3424d450b81aff9fa2653a8954b72af21c60e91ba148ac5fb65ea3e80b1ee5",
+  "baseline_revision": "1729976294d07511131d391063da5fce22353d60",
+  "files": {
+    "diagnostics-dec14/abc-dec15/protocol.md": "8d9ba54c094a32979af15dd828a5ebe1aa7bb206e467447ddd0e9a470bc66de3",
+    "diagnostics-dec14/abc-dec15/core.py": "af8449d115c27eead1c740d1bef550317913457992ae3ef35ecfaa3210e0020c",
+    "diagnostics-dec14/outer.py": "b3172a97f098bbcba62c28f0998b72dd2a4dae078619cd97d68ca3f00ac12245",
+    "diagnostics-dec14/opt_runner.py": "c38c04652af79b570843b5ef467a7c5d94667218d1058d6695375e08f45ced76",
+    "diagnostics-dec14/set_train.py": "1e5811fb050584c55bf67aaa7fd59c02bdd88cbafe3df6fcd6627c7a3c5c63d5",
+    "diagnostics-dec14/inner.py": "c02b28c2f3ea699ea9a595a8ebd82413e2198c96a3c78e414d2a022519bd33ab",
+    "assess.py": "41b38f89c0d34c658ced393287a1edcaa43377d9b95c33a54385026fffa5bd9f",
+    "forward_skill.py": "25ee66f0b1c68a063a7f87d7e59ed9450aa9056c7b8921e090f6c40ffff6da0a",
+    "mechanism.py": "9d97c0387a15f792fc5914cf547ca7bf40d364514e0df46cac95449db8858d8c",
+    "native_baseline.py": "976429d84de888766bc44aba8e7bbab3334f59b7b0f9b210c5a0aa07d67b6431",
+    "fair_shared.py": "fa8e2fcbdd8e4f7aa360487815900f692daefb8eb07c6c7339e25b7c6c51df66",
+    "paired_train.py": "241053d66d54ae4ce45f165e89651c1ea4cba23c2327227b2315e98f12461cca",
+    "stable_choice.py": "cc51da2b837b379b9c02dea9d14a0c32ce43d2a58aeb1a7bf181b70b99e03ec4"
+  },
+  "archived_inputs": {
+    "outer/runs/91501/simple/set/state.json": "e2588e40efb6b5cc92a3554def8b2a6d117ce0814c2714a14f3be04b549549f7",
+    "outer/runs/91501/simple/opt/b36-k3/0/history.json": "76984e9d64df13562ace908b2159796346679eb7f3a201ac8f65255c2547892d",
+    "outer/runs/91501/simple/opt/b72-k3/0/history.json": "e551b2855fba33a795bec115a934fffed9999153571844c12b7bd95322f26c1a",
+    "outer/runs/91501/simple/opt/b36-k3/1/history.json": "f0f5e356128a9144df5900907455cec3adf8d686ab4a4da2be3006f7c72d732c",
+    "outer/runs/91501/simple/opt/b72-k3/1/history.json": "f9ea47bd204e19096ce129f9591b36af063761c549c2f4a12d97db4ef1963a01",
+    "outer/runs/91501/simple/opt/b36-k3/2/history.json": "1358d6ac5a2e22c1c291d0d31f7ef7412abf5c624b26ebb0234f7b0dd89c2875",
+    "outer/runs/91501/simple/opt/b72-k3/2/history.json": "36429068bdad7c2e49fe6b4e7c6def8717e78cffeed37be15861222a3aab71aa",
+    "outer/runs/91502/simple/set/state.json": "8f8fccc868f7e2d007b5c69cce8d3b2775d3904cf10d1e2eb5eb4c1c321d886b",
+    "outer/runs/91502/simple/opt/b36-k3/0/history.json": "58227ca6eb67f58f7d8235f9567d62c2172fa9d7af4281aaa1e4e643b20ec249",
+    "outer/runs/91502/simple/opt/b72-k3/0/history.json": "3fd4511e77b111343f67ad349fba941231331508b4530bca8abd73cb50448da3",
+    "outer/runs/91502/simple/opt/b36-k3/1/history.json": "e07eea42b66a94f6502cd9db6f0dd944cf46b47a3a7e41916303878605ff58e5",
+    "outer/runs/91502/simple/opt/b72-k3/1/history.json": "0d4cc896cf3f5c2e7dbd3cad044f4e0e906dba76e1c1bf40fac404ac3b98bc20",
+    "outer/runs/91502/simple/opt/b36-k3/2/history.json": "440eb3b4d90acc17cfb38773e5a7e1be673426649485e3b0206f3ee4373902ee",
+    "outer/runs/91502/simple/opt/b72-k3/2/history.json": "45a5b478d81f21700b61519a11cb10e621ad315113264d7af113c42ba33d0c0e",
+    "outer/runs/91503/simple/set/state.json": "552c941cb19c01b4ff143be6ad0da92a7e44480a411a1b6647eb60349069040c",
+    "outer/runs/91503/simple/opt/b36-k3/0/history.json": "1830bac9e41c6039e837cc8c5d697dfcd855bfa3bd4a541d3876e65a1c01a929",
+    "outer/runs/91503/simple/opt/b72-k3/0/history.json": "dbf492aace04919211fcc4402e2d54da180ca29fe539285e4b4ab7fb946f9906",
+    "outer/runs/91503/simple/opt/b36-k3/1/history.json": "0c674731d0b10d3e6b91f8dc4120a7acfe524187b6d27f9d3d824be18530c58d",
+    "outer/runs/91503/simple/opt/b72-k3/1/history.json": "fffa47fd81df211dc0d0ab1c2dfbcc5d133629e2b47d36c8c31ed3773a0c434f",
+    "outer/runs/91503/simple/opt/b36-k3/2/history.json": "04495242d8eb9749deb1bef0a1061aa6c79b52f6a7ecc3e8ab8ec508b989481a",
+    "outer/runs/91503/simple/opt/b72-k3/2/history.json": "56e4e1315fe6b5e1a20a78174a3f9d67633eab4f7d6b66fd88a7259831e77fe5"
+  }
+}

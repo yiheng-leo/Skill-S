@@ -1,0 +1,79 @@
+{
+  "seeds": [
+    91701,
+    91702,
+    91703,
+    91704,
+    91705,
+    91706,
+    91707,
+    91708,
+    91709,
+    91710,
+    91711,
+    91712,
+    91713,
+    91714,
+    91715,
+    91716,
+    91717,
+    91718,
+    91719,
+    91720,
+    91721,
+    91722,
+    91723,
+    91724
+  ],
+  "texts": {
+    "old": "Choose a first action by comparing greedy completions when pending work is visible. Recompute at each call. Implement the following pseudocode faithfully even on revisions. Trust the first step more by charging its distance twice.\nFor an arriving item x with no future list, the action is a placement. Input bins is a tuple of feasible remaining capacities. The last option is fresh. If it is the only choice output [0]. For each used option i, copy bins to a list, subtract x at i, include 0, sort and find the largest adjacent difference G. Minimize (G, bins[i]-x, i) lexicographically. Output 1 for the winning used index and 0 for all other indices including fresh.\nFor known jobs U = list(unvisited), d = distances. Minimize cost. Break ties by smaller job ID. Define limited at implementation time by presence of a capacity parameter in the required signature. Without it omit all load operations. Define home = depot.\nWhen demands appears in the signature, your first guard before any simulation must be:\n    if current != depot: return min(unvisited, key=lambda k: (distances[current][k], k))\nWith no demands argument always skip this guard. U is a list copied from an immutable tuple.\nOTHERWISE always run the simulation, even away from home if unlimited. For a limited call here, full = capacity_left (there is no need to compute full from demands).\nFor every j in U:\n    pending = U.copy(); remove j from pending\n    pos = j; cost = (2) * d[current][j]\n    if limited: left = full - demands[j]\n    while pending:\n        F = all of pending if unlimited, else jobs k in pending with demands[k] <= left\n        if F is empty: cost += d[pos][home]; pos = home; left = full; continue\n        k = argmin over F of d[pos][k]\n        cost += d[pos][k]; pos = k; remove k from pending\n        if limited: left -= demands[k]\n    value[j] = cost + d[pos][home]\nReturn j minimizing value[j]. Only the first action is executed. Do not change the scoring direction or use invisible jobs.",
+    "clear": "Choose a first action by comparing greedy completions when pending work is visible. Recompute at each call. Implement the following pseudocode faithfully even on revisions. Trust the first step more by charging its distance twice.\nFor an arriving item x with no future list, the action is a placement. Input bins is a tuple of feasible remaining capacities. The last option is fresh. If it is the only choice output [0]. For each used option i, copy bins to a list, subtract x at i, include 0, sort and find the largest adjacent difference G. Minimize (G, bins[i]-x, i) lexicographically. Output 1 for the winning used index and 0 for all other indices including fresh.\nFor known jobs U = list(unvisited), d = distances. Minimize cost. Break ties by smaller job ID. Define limited at implementation time by presence of a capacity parameter in the required signature. Without it omit all load operations. Define home = depot.\nWhen demands appears in the signature, your first guard before any simulation must be:\n    if current != depot: return min(unvisited, key=lambda k: (distances[current][k], k))\nWith no demands argument always skip this guard. U is a list copied from an immutable tuple.\nOTHERWISE always run the simulation, even away from home if unlimited. For a limited call here, full = capacity_left (there is no need to compute full from demands).\nFor every j in U:\n    pending = U.copy(); remove j from pending\n    pos = j; cost = (2) * d[current][j]\n    if limited: left = full - demands[j]\n    while pending:\n        F = all of pending if unlimited, else jobs k in pending with demands[k] <= left\n        if F is empty: cost += d[pos][home]; pos = home; left = full; continue\n        k = argmin over F of d[pos][k]\n        cost += d[pos][k]; pos = k; remove k from pending\n        if limited: left -= demands[k]\n    value[j] = cost + d[pos][home]\nReturn j minimizing value[j]. Only the first action is executed. Do not change the scoring direction or use invisible jobs.\nImplementation check before returning code. Only use the depot-only shortcut when the function signature contains demands. If the signature has no demands, evaluate full continuations at EVERY decision, including away from the depot. For an arriving item, the fresh bin's capacity IS in the copied list used to compute gaps. But the fresh index must NEVER compete in the minimization if a used bin fits. Its zero OUTPUT priority is assigned AFTER minimization."
+  },
+  "N": 2,
+  "reference": [
+    [
+      12.665117132950598,
+      0.31873914321995933,
+      9.200724359419056,
+      6.437099791671219,
+      15.142295719929887,
+      5.679159301082093,
+      8.772233436025845,
+      6.094539886005101,
+      6.662781895274317,
+      11.941788668802777,
+      18.848232067170123,
+      9.755410852786195
+    ],
+    [
+      23.122269779510173,
+      4.528792292792527,
+      3.0177654278586097,
+      11.28101161747168,
+      0.0,
+      0.0,
+      35.36859845265177,
+      3.1476618471528717,
+      10.97638674180974,
+      46.783794598467225,
+      14.158433736407815,
+      7.178423413620183
+    ],
+    [
+      0.0,
+      0.0,
+      -5.000000000000004,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "hash": "110e54a0aa28f07921ac27d12982875ff17382d44c16f22593444818ffffb258",
+  "primary": "Paired selection panel scores, between-search sample SD and score-vector match to literal rule. Matching scores cannot establish matching actions. All draws included. No change to outer skills."
+}

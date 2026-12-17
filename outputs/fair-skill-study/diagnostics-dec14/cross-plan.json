@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    91501,
+    91502,
+    91503
+  ],
+  "groups": [
+    "simple-unchanged",
+    "simple-36-3-set",
+    "simple-36-3-opt",
+    "simple-36-3-evo",
+    "simple-36-3-trace",
+    "simple-72-3-set",
+    "simple-72-3-opt",
+    "simple-72-3-evo",
+    "simple-72-3-trace"
+  ],
+  "hash": "909623984b0eb160fe0fa99322d7e7f6d9ff89196fa558830b5df8af5d3caeb3",
+  "note": "Secondary check set before first readout. All training seeds evaluated on the same 3 panels, with the same frozen readout programs used for each panel. Separate how much scores vary with the cases from joint training + implementation effects. No new API calls. Nine cells are crossed, not nine independent seeds. No tuning based on these checks."
+}

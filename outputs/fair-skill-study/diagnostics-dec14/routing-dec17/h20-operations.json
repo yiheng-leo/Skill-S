@@ -1,0 +1,25 @@
+{
+ "note": "Use 40M local guard per primary nonshared training arm of the 189-opportunity routing comparison. Keep all provider constraints, protocol and scores. Applies to workers launched after this checkpoint.",
+ "calls": {
+  "simple": {
+   "n": 10878,
+   "at": 1797474499.710876,
+   "hash": "fdfff2260c72c563276dd4374a265f8ce34eb6c433b30bdd1a43892980d1817f"
+  },
+  "detailed": {
+   "n": 10879,
+   "at": 1797474499.531969,
+   "hash": "1281b4c70d32156fe53692de5422eff2b24461b3e1d9256b0537720e0586365d"
+  }
+ },
+ "files": {
+  "capacity.py": "8f8b341013e411d4f8cd3a2fb5f92497cc70ebcc6929710318eb7d60b1fd41e5",
+  "h20_allowance.py": "b56d8dc6b9daaa5d6c4ee457ec9486eea18964067c36e99b2dd7c4a801c305d8",
+  "inner20.py": "6a968f5e058d99396140a52eebccb01122db4133c5237da3f16a83d87694666e",
+  "train.py": "4c7df8ad0a583c085455a9f07db4e1e9ad6eb2d43a12794086caa87bfdb5ef9d",
+  "set20.py": "4ae9374acabc35565ad23325a30bb5296afa12d2b0c4a47dfdf380a50e3e7a1b",
+  "native20.py": "c920397c17e4ed3b7f9e4a5444a75adb278c65ec66d3c73a5144b1204693b799",
+  "worker.mjs": "6aa9ac12869452bb0186a8c0e5b781420d7c3947de697d900b73e913d73b0444",
+  "protocol.md": "67f735431794b80070dfaba8d7dec5a64e9e3eeda8955e492b349b769e6f8064"
+ }
+}

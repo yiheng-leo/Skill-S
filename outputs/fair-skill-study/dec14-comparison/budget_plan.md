@@ -1,0 +1,10 @@
+# Does a set help at a cost of three searches per problem?
+
+This is a second, exploratory diagnostic. The main evaluation stays unchanged. It compares two ways of spending three independent searches per problem. Each search still writes two drafts. Each retained program is reused across the 40 cases of its family. The test panel has been inspected in earlier work, so this is evidence for the next study and not a new holdout.
+
+- Use the same fixed per-problem selection rule as in routing_plan.md to choose one skill on its 12 selection cases. Run three searches from that one skill. Also report a stricter benchmark that picks the best such skill in hindsight for the whole problem.
+- Instead use one search from each skill. Enumerate all 27 combinations of the three available draws per skill with equal weights to estimate the expected performance of three searches, not to pick a favorable combination. Check also using matched draw indices. Neither 27 combinations nor 120 cases are repetitions of training.
+- For offline TSP and CVRP, compare the feasible routes produced by the three searches and use the shortest on each instance. No reference or optimal route is needed to make that decision. This is a portfolio of programs, distinct from choosing one skill before generation. For online bin packing future arrivals cannot be used for selection. Its numbers are hindsight diagnostics only.
+- Secondary cost curve. At one program, take one random draw from the validation-selected skill. At two programs, take one random draw per skill for the subset of two that jointly covers selection cases best. Compare with using all three possible pairs uniformly at random and with two draws of the fixed skill. At three programs use all skills vs three samples of the fixed skill. For the second program compare on the same family as the first. Include all failures. No extra model calls and no changes to training or the original test.
+
+The second program experiment is motivated by [Gao et al., ICML 2025](https://proceedings.mlr.press/v267/gao25l.html). The fixed-budget curve here uses no learned confidence threshold.

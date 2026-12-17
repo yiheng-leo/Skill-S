@@ -1,0 +1,364 @@
+{
+ "trace": {
+  "rows": [
+   {
+    "seed": 701,
+    "chain": 0,
+    "status": "complete",
+    "patches": 1,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 0,
+    "start": 7.7469457157400905,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 701,
+    "chain": 1,
+    "status": "complete",
+    "patches": 5,
+    "eligible": 1,
+    "errors": 2,
+    "changed": 0,
+    "start": 5.282377799943209,
+    "final": 5.282377799943209
+   },
+   {
+    "seed": 701,
+    "chain": 2,
+    "status": "complete",
+    "patches": 1,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 8.518495922997582,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 702,
+    "chain": 0,
+    "status": "complete",
+    "patches": 1,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 0,
+    "start": 7.801165049207309,
+    "final": 7.801165049207309
+   },
+   {
+    "seed": 702,
+    "chain": 1,
+    "status": "complete",
+    "patches": 7,
+    "eligible": 2,
+    "errors": 8,
+    "changed": 1,
+    "start": 4.5139131425896615,
+    "final": 7.391146115613328
+   },
+   {
+    "seed": 702,
+    "chain": 2,
+    "status": "complete",
+    "patches": 3,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 7.697370154521163,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 703,
+    "chain": 0,
+    "status": "complete",
+    "patches": 3,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 0,
+    "start": 7.723128696867606,
+    "final": 7.723128696867606
+   },
+   {
+    "seed": 703,
+    "chain": 1,
+    "status": "complete",
+    "patches": 5,
+    "eligible": 3,
+    "errors": 5,
+    "changed": 1,
+    "start": 6.750758901152038,
+    "final": 7.098105822573034
+   },
+   {
+    "seed": 703,
+    "chain": 2,
+    "status": "complete",
+    "patches": 2,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 8.541222654832533,
+    "final": 8.680815568791735
+   },
+   {
+    "seed": 801,
+    "chain": 0,
+    "status": "complete",
+    "patches": 2,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 7.621581390804271,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 801,
+    "chain": 1,
+    "status": "complete",
+    "patches": 7,
+    "eligible": 2,
+    "errors": 5,
+    "changed": 1,
+    "start": 6.744922877374912,
+    "final": 7.391146115613328
+   },
+   {
+    "seed": 801,
+    "chain": 2,
+    "status": "complete",
+    "patches": 2,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 8.516719718101022,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 802,
+    "chain": 0,
+    "status": "complete",
+    "patches": 1,
+    "eligible": 2,
+    "errors": 0,
+    "changed": 0,
+    "start": 7.597764371931785,
+    "final": 7.597764371931785
+   },
+   {
+    "seed": 802,
+    "chain": 1,
+    "status": "complete",
+    "patches": 5,
+    "eligible": 3,
+    "errors": 5,
+    "changed": 1,
+    "start": 4.929997123488458,
+    "final": 7.391146115613328
+   },
+   {
+    "seed": 802,
+    "chain": 2,
+    "status": "complete",
+    "patches": 2,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 8.219539481660123,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 803,
+    "chain": 0,
+    "status": "complete",
+    "patches": 3,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 7.7469457157400905,
+    "final": 8.478421780177511
+   },
+   {
+    "seed": 803,
+    "chain": 1,
+    "status": "complete",
+    "patches": 6,
+    "eligible": 1,
+    "errors": 4,
+    "changed": 0,
+    "start": 6.878836344044296,
+    "final": 6.878836344044296
+   },
+   {
+    "seed": 803,
+    "chain": 2,
+    "status": "complete",
+    "patches": 4,
+    "eligible": 3,
+    "errors": 0,
+    "changed": 1,
+    "start": 8.388500381359956,
+    "final": 9.338760010615388
+   }
+  ],
+  "stats": {
+   "patches": 60,
+   "eligible": 47,
+   "errors": 29,
+   "changed": 12
+  },
+  "improved": 12
+ },
+ "evo": {
+  "rows": [
+   {
+    "seed": 701,
+    "chain": 0,
+    "changed": 1,
+    "used": 11,
+    "start": 7.7469457157400905,
+    "final": 7.944763494311021
+   },
+   {
+    "seed": 701,
+    "chain": 1,
+    "changed": 1,
+    "used": 7,
+    "start": 7.391146115613328,
+    "final": 7.391146115613328
+   },
+   {
+    "seed": 701,
+    "chain": 2,
+    "changed": 1,
+    "used": 11,
+    "start": 8.523773540587634,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 702,
+    "chain": 0,
+    "changed": 1,
+    "used": 11,
+    "start": 7.7469457157400905,
+    "final": 9.192190418023786
+   },
+   {
+    "seed": 702,
+    "chain": 1,
+    "changed": 1,
+    "used": 10,
+    "start": 6.238449129583007,
+    "final": 7.098105822573034
+   },
+   {
+    "seed": 702,
+    "chain": 2,
+    "changed": 1,
+    "used": 10,
+    "start": 8.523773540587634,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 703,
+    "chain": 0,
+    "changed": 1,
+    "used": 12,
+    "start": 7.532592545887728,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 703,
+    "chain": 1,
+    "changed": 1,
+    "used": 4,
+    "start": 7.391146115613328,
+    "final": 8.287008677294484
+   },
+   {
+    "seed": 703,
+    "chain": 2,
+    "changed": 1,
+    "used": 6,
+    "start": 8.523773540587634,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 801,
+    "chain": 0,
+    "changed": 1,
+    "used": 8,
+    "start": 7.7469457157400905,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 801,
+    "chain": 1,
+    "changed": 1,
+    "used": 11,
+    "start": 6.238449129583007,
+    "final": 7.391146115613328
+   },
+   {
+    "seed": 801,
+    "chain": 2,
+    "changed": 0,
+    "used": 8,
+    "start": 8.523773540587634,
+    "final": 8.523773540587634
+   },
+   {
+    "seed": 802,
+    "chain": 0,
+    "changed": 1,
+    "used": 10,
+    "start": 7.7469457157400905,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 802,
+    "chain": 1,
+    "changed": 1,
+    "used": 10,
+    "start": 6.238449129583007,
+    "final": 8.478421780177511
+   },
+   {
+    "seed": 802,
+    "chain": 2,
+    "changed": 1,
+    "used": 10,
+    "start": 8.523773540587634,
+    "final": 8.680815568791735
+   },
+   {
+    "seed": 803,
+    "chain": 0,
+    "changed": 1,
+    "used": 10,
+    "start": 7.7469457157400905,
+    "final": 7.7469457157400905
+   },
+   {
+    "seed": 803,
+    "chain": 1,
+    "changed": 1,
+    "used": 2,
+    "start": 6.238449129583007,
+    "final": 7.4775107905080755
+   },
+   {
+    "seed": 803,
+    "chain": 2,
+    "changed": 0,
+    "used": 12,
+    "start": 9.785525265737952,
+    "final": 9.785525265737952
+   }
+  ],
+  "stats": {
+   "changed": 16,
+   "used": 163
+  },
+  "improved": 9
+ }
+}

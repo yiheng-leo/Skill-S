@@ -1,0 +1,5 @@
+[
+  "Choose a feasible action with low immediate cost. When two actions cost nearly the same now, compare their cheapest feasible follow-up. A small local saving can leave an expensive next step.",
+  "Preserve scarce options. Before committing, identify which remaining decisions have very few feasible alternatives. Prefer the action that keeps a useful alternative open for them, unless the immediate sacrifice is large.",
+  "Favor a tight fit when a choice completes a useful group. Estimate what remains after each feasible action, and avoid leaving a small isolated remainder that would require a separate expensive step."
+]

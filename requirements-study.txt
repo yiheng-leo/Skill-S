@@ -1,0 +1,5 @@
+# Python 3.13.2 used for the original routing study and local check.
+numpy==2.5.5
+scipy==1.18.1
+openai==3.61.0
+PyYAML==6.0.4

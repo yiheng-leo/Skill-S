@@ -1,0 +1,1 @@
+Choose the feasible unserved customer minimizing the additional closed-route distance if appended next: distance(current,j) + distance(j,depot) − distance(current,depot). From the depot this selects the nearest customer. Continue until no customer fits.

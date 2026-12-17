@@ -1,0 +1,31 @@
+{
+  "source_directory": "https://github.com/FeiLiu36/EoH-S/tree/7d4b1f77d1b101125cd713b1d247e3a2e46cf407/datasets/tsp",
+  "source_commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+  "files": [
+    {
+      "filename": "dataset_tsp_3_0.03_32_training.pkl",
+      "sha256": "19265cf6cc1d42e54af53e290870829219e11c5cfefa7b9fded33a85f1dc2518",
+      "count": 32
+    },
+    {
+      "filename": "dataset_tsp_3_0.07_32_training.pkl",
+      "sha256": "2fd829f08447807e5a2aa25df3c5080195f60a4d4d8fa915aa18fbeb8cd0342b",
+      "count": 32
+    },
+    {
+      "filename": "dataset_tsp_10_0.03_32_training.pkl",
+      "sha256": "182bfd320f0b71d7970df8ef7ad4510affa99fc0b660cb9f3f7190d0d008cd83",
+      "count": 32
+    },
+    {
+      "filename": "dataset_tsp_10_0.07_32_training.pkl",
+      "sha256": "080fa0f15f2caade8c17404989b886052b3706c205b9b972f9e48db0af3810e9",
+      "count": 32
+    }
+  ],
+  "maps": 128,
+  "maps_json_sha256": "57100225207d58b669e673be4241eef2d85752d867b683b007b8057600a74fb8",
+  "source_index": "Zero-based index in the source pickle.",
+  "city_order": "Start with source coordinates in source order. Use Python random.Random(seed).shuffle on that list. Seed is the full SHA-256 digest of UTF-8 'motivation-v1/{map_id}' as a big-endian integer. All skills share the same city numbering and start at 0.",
+  "coordinates": "Converted source coordinates to JSON numbers exactly; ignored source distances and baseline."
+}

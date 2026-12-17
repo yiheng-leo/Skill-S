@@ -1,0 +1,9 @@
+# Why is bin packing flat?
+
+Use only offline arithmetic on saved cases to check for headroom. This is an exploratory control and uses existing instances. It cannot replace the trained baseline comparison. No training search or agent receives these rules.
+
+1. Check when Best Fit meets the volume lower bound. Count how many streams can demonstrably be improved if reordering is allowed (Best Fit decreasing). This is a diagnostic, since an online policy cannot reorder items.
+2. Check a fixed family of legal online rules. The policy sees the current item, the remaining capacities of feasible open bins in original order and the capacity of one fresh bin. No full-stream features, distribution labels, or future items. Controls are Best Fit, First Fit, Worst Fit among already open bins, a preference for exact fits, a penalty for unusably small leftover capacity, a reward for leaving space for a large item, and a penalty for leaving space just under half a bin. Each rule is deterministic. All capacities are normalized to 100. Choose from a small fixed grid using only the 28 design streams and then 12 selection streams. Include Best Fit in the shortlist.
+3. Select two extra rules to complement Best Fit by greedily improving mean per-stream coverage on design, break ties by individual score. Select the strongest single rule on selection from Best Fit and the top three individuals on design. After choosing, report online scores and hindsight coverage on the 40 shared test streams. Hindsight coverage can never be reported as online execution performance. Existence of scores above zero on certain streams is enough to reject a universal ceiling. It would not establish what the trained method can achieve.
+
+The test scores of the learned methods and the volume / sorted-oracle summaries were already seen when choosing this diagnostic. Keep the original test panel fixed.

@@ -1,0 +1,1 @@
+Before choosing the next city, consider both the immediate travel cost and which unvisited cities might become expensive to return for later. It can be worth visiting a slightly farther city now if leaving it to the end would cause a detour. Use the distances among the remaining cities to estimate this risk when you rank candidates.

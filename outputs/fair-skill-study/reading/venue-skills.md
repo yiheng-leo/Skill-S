@@ -1,0 +1,10 @@
+| 论文 | arXiv 首次提交日（v1） | 截至 2026-12-13 核实的发表或录用记录 | Skill-S 论文中建议怎么用 |
+|---|---|---|---|
+| GEPA · Lakshya A Agrawal 等 | [2025-07-25](https://arxiv.org/abs/2507.19457) | **已发表** · [ICLR 2026 主会论文集](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0e9e708b6f48e14fd0ac29e167413f76-Abstract-Conference.html) | 保留。介绍如何根据执行反馈改 prompt，以及如何利用不同候选各自做得好的题。 |
+| Skill-as-Pseudocode · Xinze Li 等 | [2026-05-27](https://arxiv.org/abs/2605.27955) | **已发表** · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.889/)，引用时保留 Findings | 若比较文字和伪代码两种 skill 写法，放在表示方法一节。 |
+| EvoSkill · Salaheddin Alzubi 等 | [2026-03-03](https://arxiv.org/abs/2603.02766) | **录用** · [COLM 2026 名单](https://colm.cc/Conferences/2026/AcceptedPapers)及[官方预论文集](https://proceedings.colm.cc/paper_files/paper/2026/hash/2d9a0718883f4a2eecee3c69c7213b05-Abstract-Conference.html)（pre-proceedings） | 保留。作者把多次独立训练的技能库合并。我们需要检验共同训练能否比独立训练后合并更有效。 |
+| SkillOpt · Yifan Yang 等 | [2026-05-22](https://arxiv.org/abs/2605.23904) | **录用** · [NeurIPS 2026 悉尼 Spotlight 名单](https://neurips.cc/virtual/2026/loc/sydney/events/spotlights-2026#event-151264)及[论文展示页](https://neurips.cc/virtual/2026/poster/151264)。未核实正式论文集条目 | 保留为主要 baseline。原方法每次优化一份 skill，多次独立训练组成 set 是我们的比较设计。 |
+| MOSCOPT · Zhenyu Zhang、Jiudong Yang | [2026-09-13](https://arxiv.org/abs/2609.14399) | **官方海报日程** · [PRICAI 2026，编号 225](https://2026.pricai.org/program/posters)。[最新预印本 v2](https://arxiv.org/abs/2609.14399v2) 提交于 2026-09-18。未核实 Springer 正式章节 | 必引。已有工作共同优化多个 skills 和选择它们的规则，每步先挑 K 个。我们测的是各自生成程序后，每道题取最好成绩。不能声称首次共同优化 skill set。 |
+| SkillAdam · Gaoyuan Li 等 | [2026-09-08](https://arxiv.org/abs/2609.08944) | 仅核实到 [arXiv v1](https://arxiv.org/pdf/2609.08944v1#page=13) | 可选。图 4 展示一次训练中接受和拒绝的修改，可用于讨论训练曲线。 |
+| WikiSkill · Liyan Tang 等 | [2026-08-27](https://arxiv.org/abs/2608.27454) | 仅核实到 [arXiv v1](https://arxiv.org/pdf/2608.27454v1) | 若讨论如何把经验长期保存在外部知识库，再引。 |
+| HDSO · Fangxin Shang、Yehui Yang | [2026-06-21](https://arxiv.org/abs/2606.22330) | 仅核实到 [arXiv v1](https://arxiv.org/pdf/2606.22330v1#page=7) | 若讨论如何对同一任务分别使用和不用候选 skill 来验证其效果，再引。 |

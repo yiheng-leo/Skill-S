@@ -1,0 +1,1 @@
+Prefer the smallest immediate travel cost. At every step visit the unvisited city nearest to the current city. Break distance ties by the smaller city ID.

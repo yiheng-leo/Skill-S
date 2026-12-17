@@ -1,0 +1,9 @@
+{
+  "method": "transfer",
+  "screen": [
+    "transfer"
+  ],
+  "threshold": 0.7143587775985573,
+  "manifest": "626a4617cf835a22170a3a0e1bd56887e375941bd6025cff5a1bc51491e286d6",
+  "input_hash": "00eb99b3ae373cce96b5cf080c4619b48158c1b1ad927cb15b2c6b3f7a30ce2b"
+}

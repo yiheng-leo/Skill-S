@@ -1,0 +1,85 @@
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local datasets, reference copies, and experiment outputs
+/references/
+/data/
+/runs/
+/logs/
+/checkpoints/
+
+# Operating system files
+.DS_Store
+
+# Secrets, provider responses and training outputs
+*api_keys*
+*api-keys*
+*_keys.txt
+*credentials*.json
+*.key
+*.pem
+*.p12
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.jsonl
+*.zip
+*.whl
+**/runs/
+**/calls/
+**/requests/
+**/records/
+**/.call-locks/
+**/locks/
+**/scores/
+**/checkpoints/
+**/seed-*/
+**/STOP
+/output/
+/tmp/
+/experiments/motivation/*.png
+/experiments/motivation/examples.json
+/experiments/motivation/summary.json
+/experiments/motivation/results.md
+
+# Study folders hold code and local artifacts side by side.
+# New frozen input files should be staged explicitly after review.
+/outputs/**
+!/outputs/**/
+!/outputs/**/*.py
+!/outputs/**/*.mjs
+!/outputs/**/*.md
+/outputs/**/calls/
+/outputs/**/requests/
+/outputs/**/records/
+/outputs/**/runs/
+/outputs/**/seed-*/
+/outputs/**/locks/
+/outputs/**/.call-locks/
+/outputs/**/scores/
+/outputs/**/checkpoints/
+/outputs/**/history/
+/outputs/**/cache/
+/outputs/**/programs/
+/outputs/**/__pycache__/
+/work/**/*.json
+/work/**/*.pdf
+/work/**/*.png
+/work/**/*.csv
+/work/**/*.svg
+*.tmp

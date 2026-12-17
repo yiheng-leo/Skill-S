@@ -1,0 +1,31 @@
+{
+ "shared": {
+  "fair_shared.py": "fa8e2fcbdd8e4f7aa360487815900f692daefb8eb07c6c7339e25b7c6c51df66",
+  "assess.py": "41b38f89c0d34c658ced393287a1edcaa43377d9b95c33a54385026fffa5bd9f",
+  "lace-rounds-v1/frozen.json": "88eff8ef56fdd9bbedcd0fea84001da3638c1fcc9c21cc4bed463fa72717ce91",
+  "lace-rounds-v1/training-inputs.json": "6023f73fc019266fccafe3d280bef494f3b8101eeded4b4bd5677088d84a008c",
+  "lace-rounds-v1/instances.json": "58925661562dd09c948d9399f2649f3e7fe5a7ebba40c61f4a372d5d56a0900f"
+ },
+ "files": {
+  "evo_adapter.py": "45e5de4a6147250a30c1eb4b101d713f7dcfd72a1f89a1e001f3f4fc6dbafeae",
+  "trace_adapter.py": "f8e46a599d04460dfd3308a4d2d0467b5236443466d057e8145b6fd9b14543d0",
+  "common.py": "2ff7453ebee5ca34ceba934e9c3a4171f57dce78ea589a370731f14baf6dec14",
+  "blind.py": "eb2094f4153adba586893da7bfb22a8d181290125e286fba7d2a65cc219fb3b6",
+  "blind_score.py": "b2067bbab8f26bb170c5aabb4b1b149fecac23f393616273d4fb98b39ccf63cd",
+  "experiment.py": "5c9087d9fb412534c4ff0bcd1b2a78d72404fffbdb88c919a9197cb15f006521",
+  "protocol.md": "ace58ed9b51e4386034a1b2b025ff30c70a5bb8c97fbcb830f088814e211be21"
+ },
+ "seeds": [
+  701,
+  702,
+  703,
+  801,
+  802,
+  803
+ ],
+ "model": "CS/DeepSeek-V4-Flash-FP8",
+ "upstream": {
+  "evo": "36f6f04952293d7054145550c2b9f0b0411bff1c",
+  "trace": "3d0b52a140f002a512930252b613c49048f7d5ac"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "79cd689250ecdaeb2b6847e7207adb5cf9b3991ff0bbb8e4f6fccfc39b933003",
+  "rule": "P3 only. Amendment after two intermediate validator failures, before any 72-budget readout. The pre-existing invalid-merge policy for final candidates now covers a failed shared intermediate reduction. After both permitted attempts fail, preserve the unmodified evidence and receipts, make the six dependent candidates ineligible, score the unchanged starter for their six positions, and return the starter. No extra attempts, joins, edits or invented citations. Label failures and keep in headline. Assessment of the text concatenation is an offline check only. Any format recovery must be reported separately.",
+  "observed": [
+    [
+      91501,
+      1
+    ],
+    [
+      91502,
+      2
+    ]
+  ]
+}

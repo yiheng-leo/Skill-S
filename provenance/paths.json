@@ -1,0 +1,22 @@
+{
+  "outputs/fair-skill-study/neutral_run.py": {
+    "original": "f7c63fd6089ba251d226de1a2402ed8998931d45fc58b4d61f58c5b1843fa4f6",
+    "checkout": "b9f4997b452348e6b6c19068fa21926e8309356c9bf759a2dea57408f55c1995"
+  },
+  "outputs/fair-skill-study/native_baseline.py": {
+    "original": "976429d84de888766bc44aba8e7bbab3334f59b7b0f9b210c5a0aa07d67b6431",
+    "checkout": "9fe768dea6eb1778378a91d945f8c3370fe2e9a5e8a91ccc3bf9becf654bcb08"
+  },
+  "outputs/fair-skill-study/dec14-comparison/common.py": {
+    "original": "2ff7453ebee5ca34ceba934e9c3a4171f57dce78ea589a370731f14baf6dec14",
+    "checkout": "97aa643fe16ce6925676b13a65e83a2fe540966fc160827c1bd423105fbc695f"
+  },
+  "outputs/fair-skill-study/diagnostics-dec14/et_runner.py": {
+    "original": "50cb407573180045ecffe0d033ffcfb4f9edbbc79b39f6a41d1738cac0c49b13",
+    "checkout": "afd7935cf1095bcdaf12735adbf7a8b77f79e49af4d624a77594b161013561b2"
+  },
+  "outputs/fair-skill-study/diagnostics-dec14/inner.py": {
+    "original": "c02b28c2f3ea699ea9a595a8ebd82413e2198c96a3c78e414d2a022519bd33ab",
+    "checkout": "41657e293da288c89e779143d30872bd307a8f4505820b8dbdd33385580b1690"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "training_code": {
+    "neutral_control.py": "c6718f5144b25612157df4e6af7435f791304a79fb05ae247ae9e00923748d53",
+    "neutral_run.py": "b9f4997b452348e6b6c19068fa21926e8309356c9bf759a2dea57408f55c1995",
+    "neutral_train.py": "711240318083a21f15346e41aa0cc115f3ac901e1e2da613d8f931e7c4af28a6",
+    "neutral_harness.py": "04742a6bfbc1fc4a3a95d6605d2976c58f67ccacdf355c3792cf391f429cfa41",
+    "neutral_compare.py": "944432ca6d1e0c4449cca93a6082fee05e6882ecef1308336fa5168439662e37",
+    "contract_skill.py": "45a7573fbcebb8c87759b9c2d77ac1b1ee136740e1fc62fd47a67521bfb9dcdc",
+    "native_baseline.py": "9fe768dea6eb1778378a91d945f8c3370fe2e9a5e8a91ccc3bf9becf654bcb08",
+    "fair_shared.py": "fa8e2fcbdd8e4f7aa360487815900f692daefb8eb07c6c7339e25b7c6c51df66",
+    "paired_train.py": "241053d66d54ae4ce45f165e89651c1ea4cba23c2327227b2315e98f12461cca",
+    "skills_train.py": "65383761488fcfa8c2abfbace83b70b142b566fb92fbc4db31afd23db3cebc30",
+    "assess.py": "41b38f89c0d34c658ced393287a1edcaa43377d9b95c33a54385026fffa5bd9f",
+    "run_gap.py": "cfaaf2a5331e0adb31d2ee52a8d7fed5d7ff26b2e97d7bc914be665e733f8589",
+    "run_study.py": "06dd37d73931d31c6b47f0ece32c23058da2c7a9a6665db487e2e119d2df6158",
+    "neutral-study/protocol.md": "ff20c759b93d05dbd19b0e569e206c667f55ad0ec2cf6f9c1b57374e2c9bf44a",
+    "wiki-study/decision.md": "d708d881d91ac7d515ea182c73d8a396a5920424d62aca9954f50b8c6c485f85",
+    "instances.json": "6023f73fc019266fccafe3d280bef494f3b8101eeded4b4bd5677088d84a008c"
+  },
+  "skillopt": "1729976294d07511131d391063da5fce22353d60",
+  "panels": {
+    "301": {
+      "seeds": [
+        301,
+        302,
+        303
+      ],
+      "salt": "matched-priors-301-20261212/v1",
+      "namespace": "fair-neutral-readout",
+      "methods": [
+        "initial",
+        "native",
+        "skills",
+        "individual"
+      ],
+      "panel_sha": "54d417d68ccb0c7b4b167afb8f306b50d3b7898419958017fb40b67af5821f20",
+      "training_cases": "e82173df7211043c1257693786abac26338b21d15f3272dc051b244307c79894",
+      "initial_sha": "968cbd173e98d3233f0299f55022a36bda8ad514eede1c84cfcaa1e122c56684",
+      "skill_slots": 3,
+      "repetitions": 3,
+      "drafts": 2,
+      "cases_per_family": 40,
+      "opportunities": 36,
+      "primary": "skills vs native",
+      "aggregation": "mean independent draws per skill and instance; max across slots; mean across instances",
+      "pairing": "same seed, slot, draw, family and draft. Same text in same slot shares code."
+    },
+    "401": {
+      "seeds": [
+        401,
+        402,
+        403
+      ],
+      "salt": "matched-priors-401-20261212/v1",
+      "namespace": "fair-neutral-readout",
+      "methods": [
+        "initial",
+        "native",
+        "skills",
+        "individual"
+      ],
+      "panel_sha": "31dae6c261cb7e36e7d5cde056050ea42101de9f0f13bdffcb709cf4f7bc9772",
+      "training_cases": "e82173df7211043c1257693786abac26338b21d15f3272dc051b244307c79894",
+      "initial_sha": "968cbd173e98d3233f0299f55022a36bda8ad514eede1c84cfcaa1e122c56684",
+      "skill_slots": 3,
+      "repetitions": 3,
+      "drafts": 2,
+      "cases_per_family": 40,
+      "opportunities": 36,
+      "primary": "skills vs native",
+      "aggregation": "mean independent draws per skill and instance; max across slots; mean across instances",
+      "pairing": "same seed, slot, draw, family and draft. Same text in same slot shares code."
+    }
+  }
+}

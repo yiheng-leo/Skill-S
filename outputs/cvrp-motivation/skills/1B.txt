@@ -1,0 +1,1 @@
+At each step shortlist the three nearest capacity-feasible unserved customers, or all of them if fewer remain. Among them choose the one leaving the smallest remaining load capacity after service. Break ties by shorter immediate distance. Continue until no customer fits.

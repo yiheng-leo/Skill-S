@@ -1,0 +1,16 @@
+# Prospective supplementary checks
+
+After the main report, the new method comparison and the checks below can proceed. These are separate from the primary outcome. Core development and the six new informed-baseline pairs have priority if time, service or resource limits intervene.
+
+## Did insufficient task detail cause some of the failures?
+
+Use the frozen skill texts from the A/B/C runs at budget 36. Reuse their original readout as control. Request a new draw under the same model, temperature, requested seed, skill, task and two-draft sequence after adding only the explicit input and output invariants in trial.FACTS to the coding interface. Everything needed to construct the new prompts is available before the old test results. The decision to run this contrast was motivated by inspecting past errors. No selective prompting of failures. Use the original Skill-S, SkillOpt and S0 repeated in all three slots on the same six seeds. Test all three families on the original A/B/C panel. Selection and scoring are unchanged. Report all failures, mean Set, Fixed and Gain, changes per family, and paired differences. Retaining deterministic request seeds can reduce some variance but does not guarantee reproducibility of a hosted model. This is a targeted diagnosis on old outcomes, not independent confirmation.
+
+## Different tasks and distributions
+
+Run the hand-written rule comparisons already specified in research.md, independent of the method comparison. These can show that a benchmark distinguishes rules even when agents rarely discover working alternatives. They cannot establish an advantage for the trained skill sets.
+
+For a separate transfer check, if resources allow after the main comparison, take the three frozen skills from each new seed's original Skill-S, selected modification, informed SkillOpt and repeated initial text. Without any further skill training, supply the same new single objective to each. Design a deterministic order_jobs(times) that returns one legal job permutation under the permutation flow shop makespan objective. The input is job-major and all processing times are visible. Use three independent searches, each with two consecutive code drafts. Give 28 synthetic design cases with 20 jobs and 5, 10 or 20 machines, made by the published Taillard procedure with new random streams. Give the second draft design feedback. Retain the draft with fewer invalid outputs then higher mean relative score. Score the 12 additional synthetic validation cases and the 30 official ta001–ta030 cases. Use NEH as reference. Failures retain −100. No output of any scheduling run feeds the skill search. None of the 30 Taillard cases is used for training or draft selection. Report this as transfer of the instructions to a different task, with within-task heuristic design. It is not zero-shot execution of a pretrained program. Keep the transfer result separate from the TSP/CVRP/online bin packing results even if it is favorable.
+
+The three-implementation protocol, formulas for Set, Fixed, Gain and held-out-draw Gain, and accounting of shared calls are the same as for the main study. Use independent folders and resource limits for these studies. Use all six paired seeds in numerical launch order, reporting partial coverage if a genuine resource or service constraint intervenes.
+

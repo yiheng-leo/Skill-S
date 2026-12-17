@@ -1,0 +1,17 @@
+{
+ "seed": 91801,
+ "starts": [
+  "simple",
+  "detailed"
+ ],
+ "n": 36,
+ "inner": 20,
+ "outer": 3,
+ "native_epochs": 4,
+ "design": "0c7effaf727ef4a4c243e07344598ef157091bab8b8fb4f3ef59e241f9dca864",
+ "preview": "d38409a8768b9d9f5b2e4ab82a60998a6209591646b27ec068d61eee8c4aba6d",
+ "final": "e8f2051c6f4193907e43102f679658bbfa5a89e07f10ccfb283c11ad79c573b4",
+ "key": "routing-h20-separate-early-readout-91801-n36-v1",
+ "repeat_offset": 3600,
+ "rule": "Observer only. Never train from this readout or pool with the later 189 panel."
+}

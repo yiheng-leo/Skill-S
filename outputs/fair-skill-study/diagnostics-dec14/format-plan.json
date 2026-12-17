@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    91501,
+    91502,
+    91503
+  ],
+  "runner": "eb1b15a8d94bc3c8b70c6e3cd85abd33cf9f766c1d54634cd9e07fad9f2e1d7d",
+  "hash": {
+    "version": "dec14-matched-v1",
+    "seeds": [
+      91501,
+      91502,
+      91503
+    ],
+    "model": "CS/DeepSeek-V4-Flash-FP8",
+    "training": "cc3424d450b81aff9fa2653a8954b72af21c60e91ba148ac5fb65ea3e80b1ee5",
+    "files": {
+      "set_train.py": "1e5811fb050584c55bf67aaa7fd59c02bdd88cbafe3df6fcd6627c7a3c5c63d5",
+      "opt_runner.py": "c38c04652af79b570843b5ef467a7c5d94667218d1058d6695375e08f45ced76",
+      "et_runner.py": "50cb407573180045ecffe0d033ffcfb4f9edbbc79b39f6a41d1738cac0c49b13",
+      "inner.py": "c02b28c2f3ea699ea9a595a8ebd82413e2198c96a3c78e414d2a022519bd33ab",
+      "outer-plan.md": "4425fd49e4326a9d2f16cdd1748fbef1f97017e54afc1430c71d1b815e3b945b"
+    }
+  },
+  "plan": "After inspecting two partial chains with multiple rejected file formats and wrong target names, check whether formatting assistance rescues EvoSkill. Same three seeds, simple starter, 3x12, same operator and implementation seed requests, no extra retries, same model, prompts add formatting reminders only. Charge all opportunities including invalid proposals. Report all original and new results separately. Primary is evaluated slots. Secondary is score, reimplementation gain and cost. No replacing the original or selecting the better version."
+}

@@ -1,0 +1,44 @@
+{
+ "seeds": [
+  91801,
+  91802,
+  91803
+ ],
+ "starters": {
+  "simple": "## Summary / Guidance\nTake a feasible action with low immediate cost.\n\n## Applicable Scenarios\nUse this guidance when choosing one step at a time.\n\n## Decision Logic\nIf two options are close, prefer the one that leaves more useful choices for the remaining work.\n\n## Workflow\nCheck feasibility, compare available actions and return one valid decision.\n\n## Tips / Knowledge\nOnly use visible information. Check that the decision is valid at the beginning and end.",
+  "detailed": "## Summary / Guidance\nCompare possible first actions by estimating the cost of finishing the visible work. Execute only the chosen first action. Recompute when the state changes.\n\n## Applicable Scenarios\nUse a full simulation if all pending work is visible. If capacity limits what you can see, simulate from the depot, where loading starts at full capacity. On a partially completed trip the candidate list may hide customers.\n\n## Decision Logic\nThe cheapest first step can leave an expensive sequence. Estimate each complete route using actual distances, count the first edge once and include its final closure. When capacity hides pending work away from the depot, use the nearest feasible customer instead of assuming the visible list is complete.\n\n## Workflow\nTreat this pseudocode as a starting point. You may refine specific decisions while preserving the guiding principle.\nWith demands and current different from depot, choose the nearest feasible customer, breaking ties by smaller ID.\nOtherwise, for each visible candidate j:\n    Copy the remaining customer IDs and remove j from this copy.\n    Start at j with cost distances[current][j].\n    With demand constraints, set full to capacity_left and subtract demands[j] from remaining load.\n    While the copy is not empty:\n        Find all feasible remaining customers, or all of them if there is no load limit.\n        If none fits, add the distance to the depot, return there, reload and continue without discarding the pending customers.\n        Otherwise select the nearest feasible remaining customer and break ties by smaller ID.\n        Add the travel distance, move, update remaining capacity when applicable, and remove that customer.\n    Include the final distance back to depot in this candidate's cost.\nReturn the candidate with lowest predicted cost, breaking ties by smaller ID.\n\n## Tips / Knowledge\nKeep the input tuples immutable. Make separate simulation state for each candidate. Never invent invisible customers or include a return twice."
+ },
+ "families": [
+  "tsp",
+  "cvrp"
+ ],
+ "train": "0c7effaf727ef4a4c243e07344598ef157091bab8b8fb4f3ef59e241f9dca864",
+ "test": "e8f2051c6f4193907e43102f679658bbfa5a89e07f10ccfb283c11ad79c573b4",
+ "interfaces": {
+  "tsp": "Write select_next_node(current, depot, unvisited, distances) -> int.\nBuild a closed Euclidean tour, minimizing length. Choose an ID from unvisited.\ndistances[i][j] is the distance between nodes. The route starts at depot=0.\nAt a decision, current is the already visited node where the route now stands. Neither current nor the depot occurs in unvisited. This tuple is nonempty. Pick exactly one member. The evaluator closes the final tour.",
+  "cvrp": "Write select_next_node(current, depot, unvisited, capacity_left, demands, distances) -> int.\nMinimize total closed route length. unvisited contains only capacity-feasible customers.\nYou may choose depot=0 for an early return when away from it. If no customer fits,\nthe evaluator returns to the depot automatically and reloads. demands[i] is demand.\nAt a decision, current has already been served or is the depot. It is absent from unvisited. The tuple is nonempty and contains only remaining feasible customers. Other customers may still need service. At the depot choose a customer. Away from the depot, returning to the depot is also legal."
+ },
+ "schema": "Keep a single reusable document with these five sections in order: Summary / Guidance, Applicable Scenarios, Decision Logic, Workflow, Tips / Knowledge. Put general guidance first. Explain when it applies, why decisions work, how to implement them, and useful knowledge learned from experience. Task-specific tips, problem names, formulas and pseudocode are allowed. Avoid complete Python functions. There are no required sections by task. Do not include benchmark outcomes, instance IDs or references to the training process. The complete document safety limit is 24000 characters.",
+ "operators": {
+  "CS": "Identify instances where the current skill set performs poorly. Analyze why the existing skills struggle and develop a new skill that addresses these weaknesses through a different decision-making strategy.\n\nFocus on discovering knowledge or strategies that are missing from the current skill set. The new skill may sacrifice performance on instances already well covered by other skills.",
+  "LS": "Analyze the given skill and its evaluation feedback. Identify weaknesses, ambiguities, or limitations in its current guidance, decision logic, and workflow.\n\nDevelop an improved version of the skill while preserving its core design philosophy and existing strengths. Explain the underlying reasoning through the knowledge contained in the skill.",
+  "LR": "The given skill has demonstrated relatively strong performance. Analyze its evaluation feedback and identify one specific decision, condition, or piece of knowledge that could be improved.\n\nRefine this particular aspect while preserving the remaining effective components of the skill. Avoid unnecessary modifications to unrelated parts.",
+  "SYN": "Compare the two provided skills and their evaluation feedback. Although one skill performs better overall, the other may have advantages on particular instances.\n\nAnalyze the underlying reasons for their performance differences. Identify useful knowledge from both skills and synthesize a new skill that incorporates their complementary strengths.\n\nDevelop a coherent decision-making strategy rather than simply concatenating the two skills."
+ },
+ "model": "CS/DeepSeek-V4-Flash-FP8",
+ "skillopt": "1729976294d07511131d391063da5fce22353d60",
+ "provider": "0bf2e3e005a25ad34b27bd41d6894a15468a87d038d2cc559da872b4d5e9cb25",
+ "evaluator": "22c34ca77470373f52d12feeb87ba954edc8cad162997b2d9b21edb5a34b758e",
+ "code": {
+  "design.py": "c0cd23670a052fd07cd458e13139244d31a5f1cff1dbdcb7f8f0795765d74f5d",
+  "protocol.md": "67f735431794b80070dfaba8d7dec5a64e9e3eeda8955e492b349b769e6f8064",
+  "inner20.py": "6a968f5e058d99396140a52eebccb01122db4133c5237da3f16a83d87694666e",
+  "worker.mjs": "6aa9ac12869452bb0186a8c0e5b781420d7c3947de697d900b73e913d73b0444"
+ },
+ "shared": {
+  "inner.py": "c02b28c2f3ea699ea9a595a8ebd82413e2198c96a3c78e414d2a022519bd33ab",
+  "opt_runner.py": "c38c04652af79b570843b5ef467a7c5d94667218d1058d6695375e08f45ced76",
+  "native_baseline.py": "976429d84de888766bc44aba8e7bbab3334f59b7b0f9b210c5a0aa07d67b6431",
+  "fair_shared.py": "fa8e2fcbdd8e4f7aa360487815900f692daefb8eb07c6c7339e25b7c6c51df66"
+ }
+}

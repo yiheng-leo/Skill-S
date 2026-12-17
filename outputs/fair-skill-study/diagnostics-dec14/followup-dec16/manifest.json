@@ -1,0 +1,49 @@
+{
+  "protocol": {
+    "followup-dec16/protocol.md": "f278ee8febcb76f0d9c6ad7d8021578bdefb5e7614cc7dcace219d30dbc3ed46",
+    "followup-dec16/blind.py": "2bfec62f0ea31d76a041b7439a525a27b498f9a765a7138937cac22ba5fb4410",
+    "followup-dec16/proposal.py": "500e444d9336d54fbd0a2ddbab1239f342dcbc7963a285b1e040bf89a20639c7",
+    "followup-dec16/trial.py": "ffb6c3a9e7e6c35f24632cf5216bb9a7526eee574701e9b6d60d9958867a526d",
+    "followup-dec16/scoring.py": "4d55f9dcbf29baaf02d323527c1ba3276f6071f05d47071c6ec46609e4810a9d",
+    "followup-dec16/dispatch.py": "b9642fbbff63d93ba753a4c60ad547c59bb997a00c494fb1b0532d85fc163b8e",
+    "abc-dec15/metrics_abc.py": "db86fb6ce59ae0fd8786a7973d51ddd0a19b01fbb05036cc5fe0bfd680a5fb47",
+    "abc-dec15/candidates.py": "7ce8453e17ab67323b9547c35d44c112481ff7a6e62275ad808c86973277a5b1",
+    "abc-dec15/selection.py": "c8e1bdc8cd382025abf613525e45e538296f889b5ae9e8e97174e7eb6c3f42ac"
+  },
+  "interface_sha": [
+    "6d25c050cdc42b321ef981e95f7b176def4dac67cc9d03554fd8c3609011db46",
+    "e4212f91afec1121d3802affc2a59a1df25dcb870ec7ded93818ca2fc186b604"
+  ],
+  "model": "CS/DeepSeek-V4-Flash-FP8",
+  "panels": {
+    "skills-development-20261216-v1": "ffe67a99aad1e66f32d979801179421132e72ffa29c0e6a549a5a51ca160ff09",
+    "skills-replication-20261216-v1": "e160c489b55f85959dfbc0ccf4c3b079dae7ea81c0cb90a91a82793b5c84c82c"
+  },
+  "training": "cc3424d450b81aff9fa2653a8954b72af21c60e91ba148ac5fb65ea3e80b1ee5",
+  "data_cases": 1080,
+  "base": "e8e047262f7d296fd0ce5dc870ac0e7fb11192479a533d019d10fa6e00725dca",
+  "development": {
+    "91501/set": "bea5d1fdb2ee1e02e4d3a0c638f0617b7a21341cabe5064dcf130c85966153fa",
+    "91501/opt": "559a01503c44f52661125c4813c46cdf6293b040897e4a43c2fa6b5cf2bccc92",
+    "91502/set": "78cbfcdbd3ec7688dfbf3c8bb1b7feb65d38501e62eb2bc2ca56a5d39d46d941",
+    "91502/opt": "234649e827ddd426f0d62b0a11bcfdcd55e9268a7c08a33143bfbcdefd81bc64",
+    "91503/set": "093c30b954455187a579673897b9ce95242d2c3b1ce7a773cadd71402cfbcfac",
+    "91503/opt": "3cd2b35c38b8e6bd699eb54a2852668b9eb2f646121807f86c91c7c29978bf75"
+  },
+  "starter": "0a573bdc9ef72d818c7df92ec58e3ccef2a24789d64e98de7073a700cc6dcd3b",
+  "seeds": [
+    [
+      91501,
+      91502,
+      91503
+    ],
+    [
+      91701,
+      91702,
+      91703,
+      91704,
+      91705,
+      91706
+    ]
+  ]
+}

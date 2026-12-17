@@ -1,0 +1,1 @@
+Visit the unvisited cities in increasing order of their integer city IDs. At each step select the smallest remaining ID.

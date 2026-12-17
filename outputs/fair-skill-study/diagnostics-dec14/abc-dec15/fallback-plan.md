@@ -1,0 +1,9 @@
+# Exploratory follow-up only
+
+Added after inspecting the fresh results of seed 91603 at 36, before any other completed test block was analysed. The original primary outcomes and locked methods are unchanged. No new proposals, model calls, or consultation of confirmation scores to make decisions. All seeds reuse a shared test panel, so no follow-up on that panel can serve as an independent confirmation.
+
+Question. Can the agent tell it should keep the reference before scoring a new instance? For each retained fresh implementation of each problem, use the 28 design scores already available after the original H1/H2 choice. If any design case failed or its mean is strictly below zero, revert to the reference algorithm on this whole problem for that draw. Equality goes to the learned program. Use the same rule for every method and budget. Score zero is exactly the reference by definition. Recompute all nine-draw metrics for each set, also updating the 12 selection-case scores of the replaced implementations for the blind-by-problem policy. Keep the denominator, and charge every original call.
+
+Report the number of replacements and how many actually help, tie or hurt on the 40 confirmation instances per problem. Count the surviving invalid scores. A strong fallback can reduce Gain by removing weak outliers. The relevant question is how many avoidable losses are predictable, with Set, Fixed, Gain and the blind policy reported together. Comparing a method with fallback to one without it is not an algorithm comparison. This decision does not examine different failure penalties. The separate preplanned penalty analysis changes only invalid scores after the fact.
+
+This analysis cannot establish that an edited skill or a new evolutionary method is better. It can inform a proposal for the next independent study.
